@@ -119,19 +119,66 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Administrador.h" />
+    <ClInclude Include="Boleta.h" />
+    <ClInclude Include="DetallePedido.h" />
+    <ClInclude Include="Devolucion.h" />
+    <ClInclude Include="DispositivoRFID.h" />
+    <ClInclude Include="Estadisticas.h" />
+    <ClInclude Include="EstadoPedido.h" />
+    <ClInclude Include="Ingrediente.h" />
+    <ClInclude Include="IngredientePlato.h" />
     <ClInclude Include="Minimarket_Model.h" />
+    <ClInclude Include="Notificacion.h" />
+    <ClInclude Include="Oferta.h" />
+    <ClInclude Include="PantallaLCD.h" />
     <ClInclude Include="pch.h" />
+    <ClInclude Include="Pedido.h" />
+    <ClInclude Include="Persona.h" />
+    <ClInclude Include="Plato.h" />
+    <ClInclude Include="Producto.h" />
+    <ClInclude Include="Proveedor.h" />
+    <ClInclude Include="Reporte.h" />
+    <ClInclude Include="Reserva.h" />
     <ClInclude Include="Resource.h" />
+    <ClInclude Include="TarjetaInteligente.h" />
+    <ClInclude Include="TipoReporte.h" />
+    <ClInclude Include="TipoTransaccion.h" />
+    <ClInclude Include="Transaccion.h" />
+    <ClInclude Include="Usuario.h" />
+    <ClInclude Include="Vendedor.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Administrador.cpp" />
     <ClCompile Include="AssemblyInfo.cpp" />
+    <ClCompile Include="Boleta.cpp" />
+    <ClCompile Include="DetallePedido.cpp" />
+    <ClCompile Include="Devolucion.cpp" />
+    <ClCompile Include="DispositivoRFID.cpp" />
+    <ClCompile Include="Estadisticas.cpp" />
+    <ClCompile Include="Ingrediente.cpp" />
+    <ClCompile Include="IngredientePlato.cpp" />
     <ClCompile Include="Minimarket_Model.cpp" />
+    <ClCompile Include="Notificacion.cpp" />
+    <ClCompile Include="Oferta.cpp" />
+    <ClCompile Include="PantallaLCD.cpp" />
     <ClCompile Include="pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
     </ClCompile>
+    <ClCompile Include="Pedido.cpp" />
+    <ClCompile Include="Persona.cpp" />
+    <ClCompile Include="Plato.cpp" />
+    <ClCompile Include="Producto.cpp" />
+    <ClCompile Include="Proveedor.cpp" />
+    <ClCompile Include="Reporte.cpp" />
+    <ClCompile Include="Reserva.cpp" />
+    <ClCompile Include="TarjetaInteligente.cpp" />
+    <ClCompile Include="Transaccion.cpp" />
+    <ClCompile Include="Usuario.cpp" />
+    <ClCompile Include="Vendedor.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="app.rc" />
