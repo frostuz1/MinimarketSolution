@@ -1,0 +1,196 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly Minimarket_Model, Version=1.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class MinimarketModel.Persona: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 id : Public
+    System.String nombre : Public
+    System.String apellido : Public
+    System.String email : Public
+    System.String telefono : Public
+    System.String clave : Public
+    Int32 ContadorGlobal : Public, Static
+  Methods:
+    registrar(): PrivateScope, Public, HideBySig
+    iniciarSesion(): PrivateScope, Public, HideBySig
+    cerrarSesion(): PrivateScope, Public, HideBySig
+    actualizarDatos(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Administrador: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MinimarketModel.Persona
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    gestionarProveedores(): PrivateScope, Public, HideBySig
+    registrarOferta(): PrivateScope, Public, HideBySig
+    registrarPlato(): PrivateScope, Public, HideBySig
+    registrarProducto(): PrivateScope, Public, HideBySig
+    registrarVendedor(): PrivateScope, Public, HideBySig
+    generarReporteMensual(): PrivateScope, Public, HideBySig
+    verEstadisticas(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Boleta: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    generar(): PrivateScope, Public, HideBySig
+    imprimir(): PrivateScope, Public, HideBySig
+    calcularIGV(): PrivateScope, Public, HideBySig
+Class MinimarketModel.DetallePedido: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    calcularSubtotal(): PrivateScope, Public, HideBySig
+    aplicarPersonalizacion(): PrivateScope, Public, HideBySig
+    getSubtotal(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Devolucion: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    procesarDevolucion(): PrivateScope, Public, HideBySig
+    aprobarDevolucion(): PrivateScope, Public, HideBySig
+    rechazarDevolucion(): PrivateScope, Public, HideBySig
+    calcularMontoDevolucion(): PrivateScope, Public, HideBySig
+Class MinimarketModel.DispositivoRFID: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    leerTarjeta(): PrivateScope, Public, HideBySig
+    verificarConexion(): PrivateScope, Public, HideBySig
+    activar(): PrivateScope, Public, HideBySig
+    desactivar(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Estadisticas: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    calcularTotales(): PrivateScope, Public, HideBySig
+    obtenerTopProductos(): PrivateScope, Public, HideBySig
+    obtenerResumen(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Ingrediente: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    verificarDisponibilidad(): PrivateScope, Public, HideBySig
+    descontarStock(): PrivateScope, Public, HideBySig
+    obtenerInfo(): PrivateScope, Public, HideBySig
+Class MinimarketModel.IngredientePlato: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    getCantidad(): PrivateScope, Public, HideBySig
+    getIngrediente(): PrivateScope, Public, HideBySig
+    isOpcional(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Class1: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class MinimarketModel.Notificacion: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    enviar(): PrivateScope, Public, HideBySig
+    marcarLeida(): PrivateScope, Public, HideBySig
+    obtenerMensaje(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Oferta: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    aplicar(): PrivateScope, Public, HideBySig
+    verificarVigencia(): PrivateScope, Public, HideBySig
+    activar(): PrivateScope, Public, HideBySig
+    desactivar(): PrivateScope, Public, HideBySig
+Class MinimarketModel.PantallaLCD: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    mostrarMonto(): PrivateScope, Public, HideBySig
+    mostrarConfirmacion(): PrivateScope, Public, HideBySig
+    mostrarSaldoInsuficiente(): PrivateScope, Public, HideBySig
+    mostrarMensaje(): PrivateScope, Public, HideBySig
+    limpiarPantalla(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Pedido: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    agregarPlato(): PrivateScope, Public, HideBySig
+    agregarProducto(): PrivateScope, Public, HideBySig
+    eliminarItem(): PrivateScope, Public, HideBySig
+    calcularTotal(): PrivateScope, Public, HideBySig
+    confirmar(): PrivateScope, Public, HideBySig
+    cancelar(): PrivateScope, Public, HideBySig
+    generarResumen(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Plato: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 id : Public
+    System.String nombre : Public
+    System.String descripcion : Public
+    Double precio : Public
+    Boolean disponible : Public
+    System.String categoria : Public
+    Int32 ContadorGlobal : Public, Static
+  Methods:
+    obtenerIngredientes(): PrivateScope, Public, HideBySig
+    calcularPrecio(): PrivateScope, Public, HideBySig
+    verificarDisponibilidad(): PrivateScope, Public, HideBySig
+    aplicarOferta(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Producto: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    verificarStock(): PrivateScope, Public, HideBySig
+    actualizarStock(): PrivateScope, Public, HideBySig
+    actualizarPrecio(): PrivateScope, Public, HideBySig
+    aplicarOferta(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Proveedor: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    registrar(): PrivateScope, Public, HideBySig
+    actualizar(): PrivateScope, Public, HideBySig
+    desactivar(): PrivateScope, Public, HideBySig
+    obtenerProductos(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Reporte: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    generarVentas(): PrivateScope, Public, HideBySig
+    generarStock(): PrivateScope, Public, HideBySig
+    generarComportamientoClientes(): PrivateScope, Public, HideBySig
+    exportarPDF(): PrivateScope, Public, HideBySig
+    obtenerEstadisticas(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Reserva: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    confirmarReserva(): PrivateScope, Public, HideBySig
+    cancelarReserva(): PrivateScope, Public, HideBySig
+    notificarUsuario(): PrivateScope, Public, HideBySig
+Class MinimarketModel.TarjetaInteligente: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    validarSaldo(): PrivateScope, Public, HideBySig
+    descontarSaldo(): PrivateScope, Public, HideBySig
+    recargarSaldo(): PrivateScope, Public, HideBySig
+    obtenerSaldo(): PrivateScope, Public, HideBySig
+    activar(): PrivateScope, Public, HideBySig
+    desactivar(): PrivateScope, Public, HideBySig
+    obtenerHistorial(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Transaccion: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    registrar(): PrivateScope, Public, HideBySig
+    obtenerDetalle(): PrivateScope, Public, HideBySig
+    getTipo(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Usuario: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MinimarketModel.Persona
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    verCatalogo(): PrivateScope, Public, HideBySig
+    seleccionarPlato(): PrivateScope, Public, HideBySig
+    personalizarPedido(): PrivateScope, Public, HideBySig
+    verPrecioTotal(): PrivateScope, Public, HideBySig
+    reservarPedido(): PrivateScope, Public, HideBySig
+    recibirNotificacion(): PrivateScope, Public, HideBySig
+    pagarConTarjeta(): PrivateScope, Public, HideBySig
+    solicitarDevolucion(): PrivateScope, Public, HideBySig
+    verHistorialPedidos(): PrivateScope, Public, HideBySig
+Class MinimarketModel.Vendedor: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MinimarketModel.Persona
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    verPedidos(): PrivateScope, Public, HideBySig
+    emitirBoleta(): PrivateScope, Public, HideBySig
+    registrarProducto(): PrivateScope, Public, HideBySig
+    recargarTarjeta(): PrivateScope, Public, HideBySig
+    registrarUsuario(): PrivateScope, Public, HideBySig
+    actualizarEstadoPedido(): PrivateScope, Public, HideBySig
