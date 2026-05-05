@@ -1,0 +1,30 @@
+/**
+ * Project MinimarketSistema
+ */
+
+
+#ifndef _PERSONA_H
+#define _PERSONA_H
+
+using namespace System;
+namespace MinimarketModel {
+    public ref class Persona {
+    public:
+
+        void registrar();
+
+        void iniciarSesion();
+
+        void cerrarSesion();
+
+        void actualizarDatos();
+    private:
+        int id;
+        String nombre;
+        String apellido;
+        String email;
+        String telefono;
+        String contraseña;
+    };
+}
+#endif //_PERSONA_H
