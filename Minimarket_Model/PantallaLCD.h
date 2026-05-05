@@ -22,7 +22,7 @@ namespace MinimarketModel {
         void limpiarPantalla();
     private:
         int id;
-        String resolucion;
+        String^ resolucion;
         bool activa;
     };
 }

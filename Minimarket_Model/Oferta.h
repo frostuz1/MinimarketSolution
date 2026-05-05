@@ -20,7 +20,7 @@ namespace MinimarketModel {
     private:
 
         int id;
-        String nombre;
+        String^ nombre;
         double descuento;
         DateTime fechaInicio;
         DateTime fechaFin;

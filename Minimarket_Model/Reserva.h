@@ -2,6 +2,7 @@
  * Project MinimarketSistema
  */
 
+using namespace System;
 
 #ifndef _RESERVA_H
 #define _RESERVA_H
@@ -20,7 +21,7 @@ namespace MinimarketModel {
         int id;
         DateTime fechaReserva;
         DateTime fechaRecojo;
-        String estado;
+        String^ estado;
     };
 }
 #endif //_RESERVA_H

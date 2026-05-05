@@ -18,7 +18,7 @@ namespace MinimarketModel {
         void calcularIGV();
     private:
         int id;
-        String numeroComprobante;
+        String^ numeroComprobante;
         DateTime fechaEmision;
         double subtotal;
         double igv;

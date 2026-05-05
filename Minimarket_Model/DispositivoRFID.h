@@ -20,7 +20,7 @@ namespace MinimarketModel {
         void desactivar();
     private:
         int id;
-        String ubicacion;
+        String^ ubicacion;
         bool activo;
     };
 }

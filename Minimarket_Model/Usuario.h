@@ -32,7 +32,7 @@ namespace MinimarketModel {
 
         void verHistorialPedidos();
     private:
-        String direccion;
+        String^ direccion;
         DateTime fechaRegistro;
     };
 }

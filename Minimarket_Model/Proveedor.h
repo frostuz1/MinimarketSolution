@@ -20,11 +20,11 @@ namespace MinimarketModel {
         void obtenerProductos();
     private: 
         int id;
-        String nombreEmpresa;
-        String ruc;
-        String contacto;
-        String telefono;
-        String email;
+        String^ nombreEmpresa;
+        String^ ruc;
+        String^ contacto;
+        String^ telefono;
+        String^ email;
     };
 }
 

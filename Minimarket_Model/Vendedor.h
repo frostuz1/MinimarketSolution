@@ -26,8 +26,8 @@ namespace MinimarketModel {
 
         void actualizarEstadoPedido();
     private:
-        String codigoEmpleado;
-        String turno;
+        String^ codigoEmpleado;
+        String^ turno;
     };
 }
 #endif //_VENDEDOR_H

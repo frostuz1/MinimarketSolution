@@ -20,11 +20,11 @@ namespace MinimarketModel {
         void aplicarOferta();
     private:
         int id;
-        String nombre;
-        String descripcion;
+        String^ nombre;
+        String^ descripcion;
         double precio;
         bool disponible;
-        String categoria;
+        String^ categoria;
     };
 }
 #endif //_PLATO_H

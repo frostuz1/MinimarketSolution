@@ -21,9 +21,9 @@ namespace MinimarketModel {
     private:
         int id;
         DateTime fecha;
-        String motivo;
+        String^ motivo;
         double montoDevuelto;
-        String estado;
+        String^ estado;
     };
 }
 #endif //_DEVOLUCION_H

@@ -2,7 +2,7 @@
  * Project MinimarketSistema
  */
 
-
+#include "pch.h"
 #include "Boleta.h"
 
 /**

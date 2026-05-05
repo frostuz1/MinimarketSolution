@@ -20,7 +20,7 @@ namespace MinimarketModel {
         int cantidad;
         double precioUnitario;
         double subtotal;
-        String personalizaciones;
+        String^ personalizaciones;
     };
 }
 #endif //_DETALLEPEDIDO_H

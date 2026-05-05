@@ -20,11 +20,11 @@ namespace MinimarketModel {
         void actualizarDatos();
     private:
         int id;
-        String nombre;
-        String apellido;
-        String email;
-        String telefono;
-        String contraseña;
+        String^ nombre;
+        String^ apellido;
+        String^ email;
+        String^ telefono;
+        String^ contraseña;
     };
 }
 #endif //_PERSONA_H

@@ -24,7 +24,7 @@ namespace MinimarketModel {
         int id;
         int mes;
         int año;
-        TipoReporte tipo;
+        String^ tipo;
     };
 }
 

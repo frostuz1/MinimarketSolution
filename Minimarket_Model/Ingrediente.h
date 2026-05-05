@@ -18,8 +18,8 @@ namespace MinimarketModel {
         void obtenerInfo();
     private:
         int id;
-        String nombre;
-        String unidadMedida;
+        String^ nombre;
+        String^ unidadMedida;
         double stockActual;
         double stockMinimo;
     };

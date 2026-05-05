@@ -3,8 +3,8 @@
 using namespace System;
 
 namespace MinimarketController {
-	public ref class Class1
+	public ref class Controller
 	{
-		// TODO: Add your methods for this class here.
+		
 	};
 }

@@ -20,8 +20,8 @@ namespace MinimarketModel {
         int id;
         DateTime fecha;
         double monto;
-        String tipo;
-        String descripcion;
+        String^ tipo;
+        String^ descripcion;
     };
 }
 #endif //_TRANSACCION_H

@@ -26,7 +26,7 @@ namespace MinimarketModel {
         void obtenerHistorial();
     private:
         int id;
-        String codigoRFID;
+        String^ codigoRFID;
         double saldo;
         bool activa;
         DateTime fechaEmision;

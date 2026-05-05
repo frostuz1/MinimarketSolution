@@ -18,10 +18,10 @@ namespace MinimarketModel {
         void obtenerMensaje();
     private:
         int id;
-        String mensaje;
+        String^ mensaje;
         DateTime fechaHora;
         bool leida;
-        String tipo;
+        String^ tipo;
     };
 }
 

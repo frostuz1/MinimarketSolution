@@ -144,6 +144,14 @@
     <Reference Include="System.Data" />
     <Reference Include="System.Xml" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Minimarket_Model\Minimarket_Model.vcxproj">
+      <Project>{24fe02e5-aeee-7d0b-2dfe-a4bb462d2a96}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Minimarket_Persistence\Minimarket_Persistence.vcxproj">
+      <Project>{4fd2565d-b30b-f727-3e2c-bab74d11698d}</Project>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
