@@ -1,0 +1,8 @@
+﻿  pch.cpp
+  AssemblyInfo.cpp
+  Minimarket_Controller.cpp
+  Generating Code...
+C:\Users\jcpch\OneDrive\Desktop\CURSOS\POO\minimarket\Minimarket\Minimarket_Controller\Minimarket_Controller.h(30,1): warning C4715: 'MinimarketController::Controller::iniciarSesion': not all control paths return a value
+  .NETFramework,Version=v4.8.AssemblyAttributes.cpp
+  AssemblyInfo.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  Minimarket_Controller.vcxproj -> C:\Users\jcpch\OneDrive\Desktop\CURSOS\POO\minimarket\Minimarket\x64\Debug\Minimarket_Controller.dll
