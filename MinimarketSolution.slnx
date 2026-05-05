@@ -3,7 +3,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Controller/Controller.vcxproj" />
-  <Project Path="MinimarketModel/MinimarketModel.vcxproj" />
-  <Project Path="View/View.vcxproj" />
+  <Project Path="Minimarket_Controller/Minimarket_Controller.vcxproj" />
+  <Project Path="Minimarket_GUIP/Minimarket_GUIP.vcxproj" />
+  <Project Path="Minimarket_Model/Minimarket_Model.vcxproj" />
+  <Project Path="Minimarket_Persistence/Minimarket_Persistence.vcxproj" />
 </Solution>

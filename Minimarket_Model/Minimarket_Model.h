@@ -5,6 +5,6 @@ using namespace System;
 namespace MinimarketModel {
 	public ref class Class1
 	{
-		// TODO: Agregue aquí los métodos de esta clase.
+		// TODO: Add your methods for this class here.
 	};
 }
