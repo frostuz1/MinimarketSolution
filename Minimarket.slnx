@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Minimarket_Controller/Minimarket_Controller.vcxproj" />
+  <Project Path="Minimarket_Model/Minimarket_Model.vcxproj" />
+  <Project Path="Minimarket_View/Minimarket_View.vcxproj" />
+</Solution>
