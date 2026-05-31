@@ -120,10 +120,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="..\..\..\source\repos\Ventana_Principal_Admin\VIEW\MyForm.cpp" />
     <ClCompile Include="Almuerzos.cpp" />
     <ClCompile Include="Cenas.cpp" />
     <ClCompile Include="Desayuno.cpp" />
     <ClCompile Include="Login.cpp" />
+    <ClCompile Include="MyForm.cpp" />
     <ClCompile Include="ResumenCompra.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -139,9 +141,17 @@
     <ClInclude Include="Login.h">
       <FileType>CppForm</FileType>
     </ClInclude>
+    <ClInclude Include="Administrador.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
     <ClInclude Include="ResumenCompra.h">
       <FileType>CppForm</FileType>
     </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Administrador.resx">
+      <DependentUpon>Administrador.h</DependentUpon>
+    </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
