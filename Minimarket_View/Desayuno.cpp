@@ -1,4 +1,4 @@
-#include "Desayuno.h";
+#include "Login.h";
 
 using namespace System;
 using namespace System::Windows::Forms;
@@ -9,6 +9,6 @@ void Main(array<String^>^ args) {
 	Application::EnableVisualStyles();
 	Application::SetCompatibleTextRenderingDefault(false);
 	//POOInduction is your project name
-	formsUsuario::Desayuno form;
+	MinimarketView::Login form;
 	Application::Run(% form);
 }

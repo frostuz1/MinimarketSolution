@@ -393,6 +393,7 @@ namespace MinimarketView {
             this->panel2->Name = L"panel2";
             this->panel2->Size = System::Drawing::Size(590, 449);
             this->panel2->TabIndex = 2;
+            this->panel2->Paint += gcnew System::Windows::Forms::PaintEventHandler(this, &MyForm::panel2_Paint);
             // 
             // label30
             // 
@@ -1001,6 +1002,7 @@ namespace MinimarketView {
             this->Controls->Add(this->panel1);
             this->Name = L"MyForm";
             this->Text = L"MyForm";
+            this->Load += gcnew System::EventHandler(this, &MyForm::MyForm_Load);
             this->panel1->ResumeLayout(false);
             this->panel2->ResumeLayout(false);
             this->panel2->PerformLayout();
@@ -1030,5 +1032,9 @@ namespace MinimarketView {
 
         }
 #pragma endregion
-	};
+    private: System::Void panel2_Paint(System::Object^ sender, System::Windows::Forms::PaintEventArgs^ e) {
+    }
+private: System::Void MyForm_Load(System::Object^ sender, System::EventArgs^ e) {
+}
+};
 }

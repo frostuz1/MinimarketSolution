@@ -120,22 +120,44 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\source\repos\Ventana_Principal_Admin\VIEW\MyForm.cpp" />
+    <ClCompile Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\EliminarForm.cpp" />
+    <ClCompile Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\InicioForm.cpp" />
+    <ClCompile Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\ListadoPersonalForm.cpp" />
+    <ClCompile Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\MyForm.cpp" />
+    <ClCompile Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\PedidoDataLocal.cpp" />
+    <ClCompile Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\PedidoForm.cpp" />
+    <ClCompile Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\RegistrarForm.cpp" />
     <ClCompile Include="Almuerzos.cpp" />
     <ClCompile Include="Cenas.cpp" />
+    <ClCompile Include="CrearCuenta.cpp" />
     <ClCompile Include="Desayuno.cpp" />
+    <ClCompile Include="EstadoPedidoUsuario.cpp" />
     <ClCompile Include="Login.cpp" />
-    <ClCompile Include="MyForm.cpp" />
+    <ClCompile Include="RegistroExitoso.cpp" />
     <ClCompile Include="ResumenCompra.cpp" />
+    <ClCompile Include="Tienda.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\EliminarForm.h" />
+    <ClInclude Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\InicioForm.h" />
+    <ClInclude Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\ListadoPersonalForm.h" />
+    <ClInclude Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\MyForm.h" />
+    <ClInclude Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\PedidoDataLocal.h" />
+    <ClInclude Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\PedidoForm.h" />
+    <ClInclude Include="..\..\..\..\Downloads\VentanaVendedor\VentanaVendedor\VentanaPersonal1\RegistrarForm.h" />
     <ClInclude Include="Almuerzos.h">
       <FileType>CppForm</FileType>
     </ClInclude>
     <ClInclude Include="Cenas.h">
       <FileType>CppForm</FileType>
     </ClInclude>
+    <ClInclude Include="CrearCuenta.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
     <ClInclude Include="Desayuno.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="EstadoPedidoUsuario.h">
       <FileType>CppForm</FileType>
     </ClInclude>
     <ClInclude Include="Login.h">
@@ -144,13 +166,43 @@
     <ClInclude Include="Administrador.h">
       <FileType>CppForm</FileType>
     </ClInclude>
+    <ClInclude Include="RegistroExitoso.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
     <ClInclude Include="ResumenCompra.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Tienda.h">
       <FileType>CppForm</FileType>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Administrador.resx">
       <DependentUpon>Administrador.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Almuerzos.resx">
+      <DependentUpon>Almuerzos.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cenas.resx">
+      <DependentUpon>Cenas.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrearCuenta.resx">
+      <DependentUpon>CrearCuenta.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Desayuno.resx">
+      <DependentUpon>Desayuno.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EstadoPedidoUsuario.resx">
+      <DependentUpon>EstadoPedidoUsuario.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RegistroExitoso.resx">
+      <DependentUpon>RegistroExitoso.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tienda.resx">
+      <DependentUpon>Tienda.h</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
